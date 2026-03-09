@@ -1,0 +1,1 @@
+service: myService     stage: dev     provider: aws@3      functions:.+?(app).tsx?$
